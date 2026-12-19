@@ -1,0 +1,6 @@
+{
+  "name": "Farm Kit India - Desi AI Agriculture",
+  "description": "Desi AI agricultural platform for Indian farmers with AI Kisan Mitra, crop disease doctor, live mandi rates, equipment marketplace, delivery tracking, and GPS map integration.",
+  "requestFramePermissions": ["geolocation", "microphone", "camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
